@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.media {
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-muted);
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  min-height: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.name {
+  margin: var(--space-2) 0 0;
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.weight {
+  margin: 0 0 var(--space-3);
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.buy {
+  margin-top: auto;
+  padding: var(--space-2) var(--space-4);
+  border-radius: 999px;
+  background: var(--color-cta);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.buy:hover {
+  background: var(--color-cta-hover);
+  color: #fff;
+}

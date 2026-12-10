@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="presentation">
+  <rect width="720" height="540" fill="#efe0cb" />
+  <ellipse cx="370" cy="470" rx="320" ry="44" fill="#e4d0b6" opacity="0.7" />
+
+  <path d="M0 402c120-26 200 18 300-6 90-22 160-6 240 14 70 18 130 6 180-10v140H0Z" fill="#e9d7be" />
+  <path d="M0 446c120-20 200 16 300-4 90-18 160-2 240 14 70 14 130 6 180-8" fill="none" stroke="#dcc6a7" stroke-width="3" />
+
+  <!-- bowl -->
+  <path d="M168 282h380c-14 116-82 176-190 176s-176-60-190-176Z" fill="#f6ecdc" stroke="#d8bf9d" stroke-width="4" />
+  <ellipse cx="358" cy="286" rx="190" ry="42" fill="#fdf8ef" stroke="#d8bf9d" stroke-width="3" />
+  <ellipse cx="358" cy="292" rx="162" ry="31" fill="#f8efe1" />
+
+  <!-- yogurt swirl -->
+  <path d="M250 292c20-16 48-16 68 0s48 16 68 0 48-16 68 0" fill="none" stroke="#eadbc6" stroke-width="8" stroke-linecap="round" />
+
+  <!-- granola -->
+  <g fill="#b07c45">
+    <circle cx="232" cy="286" r="7" /><circle cx="258" cy="300" r="6" /><circle cx="284" cy="284" r="7" />
+    <circle cx="312" cy="302" r="8" /><circle cx="342" cy="286" r="6" /><circle cx="372" cy="304" r="7" />
+    <circle cx="404" cy="288" r="7" /><circle cx="432" cy="302" r="6" /><circle cx="458" cy="286" r="7" />
+    <circle cx="478" cy="304" r="6" /><circle cx="300" cy="318" r="6" /><circle cx="390" cy="318" r="6" />
+  </g>
+  <g fill="#8a5a30">
+    <ellipse cx="270" cy="314" rx="11" ry="6" transform="rotate(-18 270 314)" />
+    <ellipse cx="354" cy="312" rx="10" ry="6" transform="rotate(14 354 312)" />
+    <ellipse cx="446" cy="314" rx="10" ry="6" transform="rotate(-12 446 314)" />
+  </g>
+
+  <!-- strawberries -->
+  <g>
+    <path d="M392 214c30-20 66-6 70 30 3 30-28 50-58 40-28-10-38-50-12-70Z" fill="#b53c35" />
+    <path d="M404 214c8-12 24-14 34-6-4 10-18 12-30 10Z" fill="#5f7a45" />
+    <g fill="#e9c9a0">
+      <circle cx="410" cy="244" r="2" /><circle cx="426" cy="236" r="2" /><circle cx="438" cy="250" r="2" />
+      <circle cx="416" cy="262" r="2" /><circle cx="432" cy="268" r="2" /><circle cx="444" cy="238" r="2" />
+    </g>
+  </g>
+  <g>
+    <path d="M246 224c28-18 62-2 62 28 0 26-26 44-54 34-24-9-32-44-8-62Z" fill="#c1443b" />
+    <path d="M258 224c8-10 22-12 32-6-4 10-18 12-28 10Z" fill="#5f7a45" />
+    <g fill="#f0d2aa">
+      <circle cx="264" cy="250" r="2" /><circle cx="280" cy="244" r="2" /><circle cx="292" cy="258" r="2" />
+      <circle cx="270" cy="268" r="2" /><circle cx="286" cy="274" r="2" />
+    </g>
+  </g>
+
+  <!-- blueberries -->
+  <g fill="#4f5f7a">
+    <circle cx="486" cy="244" r="12" /><circle cx="512" cy="262" r="10" /><circle cx="472" cy="272" r="9" />
+    <circle cx="528" cy="240" r="8" />
+  </g>
+  <g fill="#7d8ba3" opacity="0.7">
+    <circle cx="482" cy="240" r="3" /><circle cx="508" cy="258" r="2.5" /><circle cx="468" cy="268" r="2" />
+  </g>
+
+  <!-- mint -->
+  <g stroke="#5f7a45" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M522 226c18-16 30-36 34-58" />
+    <path d="M536 204c-12-2-20-10-24-22M548 184c12-2 20-10 24-22" />
+  </g>
+
+  <!-- spoon -->
+  <path d="M120 470 60 418" stroke="#c9b089" stroke-width="12" stroke-linecap="round" />
+  <ellipse cx="72" cy="404" rx="24" ry="14" transform="rotate(-42 72 404)" fill="#d8bf9d" />
+
+  <!-- sprig -->
+  <g stroke="#9c855e" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M640 150c-22 32-34 68-38 112" />
+    <path d="M626 174c-12-4-22-12-26-24M614 202c-12-4-22-12-26-24M604 232c-12-4-22-12-26-24M634 174c12-4 22-12 26-24M622 202c12-4 22-12 26-24M612 232c12-4 22-12 26-24" />
+  </g>
+</svg>

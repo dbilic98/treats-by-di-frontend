@@ -1,0 +1,5 @@
+.highlight {
+  border-radius: var(--radius-md);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}

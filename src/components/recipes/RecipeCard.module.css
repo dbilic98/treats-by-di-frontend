@@ -1,0 +1,79 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: var(--space-5);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.media {
+  align-self: start;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-muted);
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  min-height: 12rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.body {
+  min-width: 0;
+}
+
+.draftBadge {
+  display: inline-block;
+  margin: 0 0 var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border: 1px dashed var(--color-accent);
+  border-radius: 999px;
+  background: var(--color-surface-muted);
+  color: var(--color-primary-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0 0 var(--space-3);
+  color: var(--color-primary);
+  font-size: 1.4rem;
+}
+
+.sectionLabel {
+  margin: var(--space-4) 0 var(--space-2);
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.list {
+  margin: 0;
+  padding-left: var(--space-4);
+  color: var(--color-text);
+}
+
+.list li + li {
+  margin-top: var(--space-1);
+}
+
+@media (max-width: 700px) {
+  .card {
+    grid-template-columns: 1fr;
+    padding: var(--space-4);
+  }
+
+  .image {
+    min-height: 8rem;
+  }
+}

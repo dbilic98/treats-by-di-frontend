@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="presentation">
+  <rect width="720" height="540" fill="#f1e3cf" />
+  <ellipse cx="360" cy="470" rx="310" ry="42" fill="#e5d2b8" opacity="0.7" />
+
+  <!-- cloth -->
+  <path d="M40 420c90-30 150 10 230-14 70-21 120-12 180 8 74 25 150 8 230-18v144H40Z" fill="#e8d6bd" />
+  <path d="M40 450c90-20 150 12 230-8 70-18 120-8 180 10 74 22 150 6 230-16" fill="none" stroke="#dcc7a9" stroke-width="3" />
+
+  <!-- bag -->
+  <rect x="424" y="92" width="198" height="330" rx="14" fill="#d8bd98" />
+  <path d="M424 140h198" stroke="#c7a97f" stroke-width="3" />
+  <path d="M424 124c34-14 66-14 99 0s65 14 99 0" fill="none" stroke="#b99a70" stroke-width="2.5" />
+  <rect x="452" y="210" width="142" height="156" rx="10" fill="#f7eddd" stroke="#c7a97f" stroke-width="2" />
+  <g fill="#a97a44">
+    <circle cx="478" cy="240" r="7" /><circle cx="500" cy="252" r="6" /><circle cx="522" cy="236" r="7" />
+    <circle cx="546" cy="256" r="8" /><circle cx="568" cy="240" r="6" /><circle cx="488" cy="276" r="7" />
+    <circle cx="514" cy="284" r="8" /><circle cx="540" cy="272" r="6" /><circle cx="566" cy="288" r="7" />
+    <circle cx="498" cy="312" r="6" /><circle cx="526" cy="318" r="8" /><circle cx="554" cy="306" r="7" />
+    <circle cx="580" cy="322" r="6" /><circle cx="512" cy="344" r="7" /><circle cx="542" cy="346" r="6" />
+  </g>
+  <g fill="#7b4f2a">
+    <ellipse cx="532" cy="300" rx="10" ry="6" transform="rotate(-18 532 300)" />
+    <ellipse cx="564" cy="268" rx="9" ry="5" transform="rotate(16 564 268)" />
+  </g>
+  <text x="523" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#6b4a2f" letter-spacing="2">TREATS</text>
+  <text x="523" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#8a6a4a" letter-spacing="3">BY DI</text>
+  <text x="523" y="396" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#6b4a2f">500 g</text>
+
+  <!-- bowl -->
+  <path d="M120 300h250c-10 84-54 126-125 126s-115-42-125-126Z" fill="#f2e5d3" stroke="#d6bb98" stroke-width="4" />
+  <ellipse cx="245" cy="302" rx="126" ry="30" fill="#fbf4e8" stroke="#d6bb98" stroke-width="3" />
+  <g fill="#b07c45">
+    <circle cx="190" cy="296" r="7" /><circle cx="214" cy="304" r="6" /><circle cx="238" cy="292" r="7" />
+    <circle cx="262" cy="304" r="8" /><circle cx="286" cy="294" r="6" /><circle cx="306" cy="306" r="6" />
+    <circle cx="204" cy="316" r="6" /><circle cx="250" cy="318" r="7" /><circle cx="278" cy="316" r="6" />
+  </g>
+  <g fill="#8a5a30">
+    <ellipse cx="172" cy="310" rx="12" ry="7" transform="rotate(-20 172 310)" />
+    <ellipse cx="228" cy="286" rx="11" ry="6" transform="rotate(14 228 286)" />
+    <ellipse cx="298" cy="318" rx="10" ry="6" transform="rotate(-10 298 318)" />
+  </g>
+
+  <!-- spilled granola and almonds -->
+  <g fill="#b07c45">
+    <circle cx="352" cy="400" r="6" /><circle cx="372" cy="416" r="5" /><circle cx="338" cy="424" r="5" />
+    <circle cx="392" cy="402" r="4" /><circle cx="310" cy="408" r="4" />
+  </g>
+  <g fill="#8a5a30">
+    <ellipse cx="386" cy="430" rx="11" ry="6" transform="rotate(-22 386 430)" />
+    <ellipse cx="356" cy="440" rx="10" ry="6" transform="rotate(12 356 440)" />
+  </g>
+
+  <!-- sprig -->
+  <g stroke="#9c855e" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M628 182c-24 34-38 74-42 122" />
+    <path d="M612 206c-14-4-24-14-28-28M600 236c-14-4-24-14-28-28M590 268c-14-4-24-14-28-28M620 206c14-4 24-14 28-28M608 236c14-4 24-14 28-28M598 268c14-4 24-14 28-28" />
+  </g>
+</svg>
